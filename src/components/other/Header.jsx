@@ -19,9 +19,9 @@ const Header = (props) => {
 
   
   return (
-    <div className='flex items-end justify-between'>
-        <h1 className='text-2xl font-medium'>Hello <br /> <span className='text-3xl font-semibold'>username 👋</span></h1>
-        <button onClick={logOutUser} className='bg-red-600 text-base font-medium text-white px-5 py-2 rounded-sm'>Log Out</button>
+    <div className='flex items-end justify-between glass-panel p-6 rounded-2xl mb-8 animate-fade-in'>
+        <h1 className='text-2xl font-medium text-gray-200'>Hello <br /> <span className='text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400'>username 👋</span></h1>
+        <button onClick={logOutUser} className='bg-red-600/80 hover:bg-red-500 text-base font-medium text-white px-6 py-2.5 rounded-xl transition-all duration-300 shadow-lg hover:shadow-red-500/30'>Log Out</button>
     </div>
   )
 }
